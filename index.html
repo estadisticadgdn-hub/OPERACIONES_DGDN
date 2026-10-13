@@ -135,7 +135,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   animation:entrada .9s .24s cubic-bezier(.2,.8,.2,1) both;
 }
 
-/* ===== PANEL DE SISTEMAS (a la derecha, como el cuadro de la referencia) ===== */
+/* ===== PANEL DE SISTEMAS ===== */
 .hero-side{
   background:var(--white);
   padding:36px 30px;
@@ -161,7 +161,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   box-shadow:0 4px 12px rgba(13,27,42,.14);
   transition:transform .3s ease, box-shadow .3s ease, background .3s ease, color .3s ease, border-color .3s ease;
 }
-.btn::before{ /* brillo que cruza el botón */
+.btn::before{
   content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;
   background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);
   transform:skewX(-20deg);transition:left .6s ease;
@@ -197,7 +197,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   transition:transform .35s ease, box-shadow .35s ease;
   overflow:hidden;
 }
-.card::after{ /* halo suave al pasar el mouse */
+.card::after{
   content:"";position:absolute;right:-50px;top:-50px;width:150px;height:150px;border-radius:50%;
   background:radial-gradient(circle,var(--accent,var(--navy)),transparent 70%);
   opacity:0;transition:opacity .4s ease;pointer-events:none;
@@ -270,6 +270,7 @@ footer strong{display:block;font-family:'DM Serif Display',serif;font-weight:400
     <a href="#sistemas">Sistemas</a>
     <a href="#planes">Planes</a>
     <a href="#eventos">Eventos</a>
+    <a href="#roles">Roles</a>
   </nav>
 </header>
 
@@ -284,6 +285,7 @@ footer strong{display:block;font-family:'DM Serif Display',serif;font-weight:400
       <h1>Dirección General Departamentales Norte</h1>
       <h2>Sistema de Carga de Consignas</h2>
     </div>
+
 
     <div class="hero-side">
       <h3>Sistemas</h3>
@@ -326,7 +328,7 @@ footer strong{display:block;font-family:'DM Serif Display',serif;font-weight:400
         <span class="ir">Ingresar ›</span>
       </a>
 
-      <!-- NUEVO: MONITOR DE CARGA / EDITOR DE PLAN DE CONTINGENCIA -->
+      <!-- MONITOR DE CARGA / EDITOR DE PLAN DE CONTINGENCIA -->
       <a class="card storm"
          href="https://script.google.com/macros/s/AKfycbzLsiWEvFHRE7-clKVwdr6_2_Rdb4BXZTgKYC7JVzJB1NyW75Q1N_85qCZVv2Ne9oUi/exec?page=monitor"
          target="_blank" rel="noopener noreferrer">
@@ -355,6 +357,30 @@ footer strong{display:block;font-family:'DM Serif Display',serif;font-weight:400
         </div>
         <h4>FESTEJOS PRIMAVERA DGDN</h4>
         <p>Carga de novedades del evento por dependencia</p>
+        <span class="ir">Ingresar ›</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- DESIGNACIÓN DE ROLES -->
+  <section class="seccion" id="roles">
+    <div class="seccion-head"><h3>Designación de Roles</h3></div>
+    <div class="grid">
+
+      <!-- DESIGNACIÓN DE ROLES EN SISTEMAS -->
+      <a class="card gold"
+         href="https://script.google.com/macros/s/AKfycbzoivtxbOUP4WL3hNqXZwl0auz5Np2aImuzRFn8ZlGEaJPEsGOlbNyUDa4HPPVaH2ez3Q/exec"
+         target="_blank" rel="noopener noreferrer">
+        <div class="icono">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+            <path d="M4 21c0-3.5 3.6-6 8-6s8 2.5 8 6"/>
+            <path d="M17 5.5l1.5 1.5L21 4.5"/>
+          </svg>
+        </div>
+        <h4>DESIGNACIÓN DE ROLES EN SISTEMAS</h4>
+        <p>Asignación y gestión de roles del personal en los sistemas</p>
         <span class="ir">Ingresar ›</span>
       </a>
 
